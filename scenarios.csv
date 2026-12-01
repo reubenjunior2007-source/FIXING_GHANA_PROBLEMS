@@ -1,0 +1,5 @@
+scenario,churches_used,gdp_pct_p5,gdp_pct_p50,gdp_pct_p95,prob_gain,prob_gain_over_1pct,net_jobs_p50,beds_added_p50,beds_per_1000_after,schools_added_p50,engineering_sites_p50,cost_gbp_bn_p50
+"A. Close all, original mix",25810,-0.129,0.206,0.605,0.85,0.002,-2405.561,25679.092,1.734,2356.592,2064.837,40.694
+"B. Close all, engineering+education",25810,-0.094,0.249,0.69,0.881,0.006,1269.723,10271.637,1.233,4124.037,6452.617,40.694
+C. Close smallest 30%,7743,0.043,0.12,0.24,0.998,0.0,16333.294,7703.728,1.15,706.978,619.451,12.208
+D. Shared-use partnership (30%),7743,0.135,0.235,0.389,1.0,0.0,43681.736,6933.355,1.125,777.675,929.177,6.21
