@@ -1,0 +1,9 @@
+item,value,type,source
+registered_churches_national,13000,reported,Minister of Local Government in Parliament 18 Feb 2026 (via Rainbow Radio; Registrar-General keeps no consolidated total)
+registered_churches_greater_accra_2025,2200,reported,Same Parliament answer via GNA
+unregistered_churches_greater_accra,2000,reported,Minister's statement via Citi Newsroom / GhanaWeb ("over 2000")
+greater_accra_single_owner_share,0.981,reported,GNA
+model_low,13000,assumption,Registered only
+model_central,25000,assumption,Registered x 1.9 (Greater Accra total-to-registered ratio)
+model_high,40000,assumption,Analyst assumption; not sourced
+christians_2021,21932708,census,Ghana Statistical Service 2021 PHC

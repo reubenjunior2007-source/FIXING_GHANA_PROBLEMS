@@ -1,0 +1,11 @@
+indicator,value,year,source
+population,30832019,2021,Ghana Statistical Service census
+gdp_ghs_bn,1400,2025,GSS via GNA
+gdp_share_agriculture,0.228,2025,GSS
+gdp_share_industry,0.313,2025,GSS
+gdp_share_services,0.459,2025,GSS
+labour_force,13927871,2024,Wikipedia Economy of Ghana (estimate)
+hospital_beds_per_1000,0.9,2025,Korle-Bu board chair (GRNMA cites 0.7 in Mar 2026)
+primary_schools,18530,2020,UNICEF/Fitch via GIPC report
+junior_secondary_schools,8850,2020,Same
+senior_secondary_schools,700,2020,Same (looks low; indicative)
